@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-12-29
+
+- Fix audited Vite and unzipper dependencies (#68)
+
 ## 2026-12-28
 
 - Update minimatch to resolve production audit advisories (#62)
