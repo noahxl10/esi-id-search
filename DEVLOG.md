@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-12-28
+
+- Update minimatch to resolve production audit advisories (#62)
+
 ## 2026-11-11
 
 - Record current-record migrations and hosting discovery
